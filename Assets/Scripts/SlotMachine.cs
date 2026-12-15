@@ -71,7 +71,7 @@ public class SlotMachine : MonoBehaviour
 
         // Lower the bet automatically if it is no longer affordable.
         while (betIndex > 0 && credits < Bet) betIndex--;
-        Refresh(winnings > 0 ? $"YOU WIN {winnings}!" : "Try again");
+        Refresh(winnings > 0 ? $"YOU WIN {winnings}!" : "No win - pull again!");
         if (credits < Bet) ui.ShowPopup(true);
     }
 
