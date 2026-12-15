@@ -36,6 +36,7 @@ File > Build Profiles > Web, and click Build And Run.
 
 ## Payouts
 | Symbol | Chance per reel | Pays (x bet) |
+|---|---|---|
 | Cherry | 35%             | 7x           |
 | Bell   | 30%             | 10x          |
 | BAR    | 23%             | 18x          |
