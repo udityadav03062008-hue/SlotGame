@@ -8,6 +8,7 @@ with 500 credits and picks a bet of 10, 50 or 100, by either raising or lowering
 ## How to Run the WebGL Build
 
 Option 1: Play online (paste this link)
+
 https://udityadav03062008-hue.github.io/SlotGame/Build/WebGL/
 
 Option 2: Run locally with Python
