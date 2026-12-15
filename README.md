@@ -126,7 +126,7 @@ Ideas that could be added with more time:
   with a mute button.
   
 - **On-screen paytable:** a small panel showing what each combination pays.
-- 
+ 
 - **Winning line highlight:** a glow around the middle row when the symbols
   match.
   
